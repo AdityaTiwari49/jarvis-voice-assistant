@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+models/
+recordings/
+*.wav
+*.mp3
+*.flac
+*.jsonl
+benchmark-results.json
+.env
+*.zip

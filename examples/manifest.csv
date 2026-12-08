@@ -1,0 +1,5 @@
+path,reference,condition
+recordings/01-quiet.wav,what time is it,quiet
+recordings/02-background-noise.wav,what time is it,background noise
+recordings/03-quiet.wav,take a note pick up milk,quiet
+recordings/04-background-noise.wav,take a note pick up milk,background noise
